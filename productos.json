@@ -211,7 +211,7 @@
     "desc": "FINO A LA CAL INTERIOR X 25 KG \"WEBER\"",
     "cat": "cemento",
     "unit": "unidad",
-    "price": 10574.94,
+    "price": 10919.77,
     "frac": false,
     "sinstock": false
   },
@@ -256,7 +256,7 @@
     "desc": "BOLSA PEGAMENTO IMPERMEABLE X 25 KGS. \"CONSTRUKOR\"",
     "cat": "ceramicos",
     "unit": "unidad",
-    "price": 7920.0,
+    "price": 8175.97,
     "frac": false,
     "sinstock": false
   },
@@ -661,7 +661,7 @@
     "desc": "CERESITA X  1KG",
     "cat": "ferreteria",
     "unit": "unidad",
-    "price": 4900.0,
+    "price": 5074.76,
     "frac": false,
     "sinstock": false
   },
@@ -688,7 +688,7 @@
     "desc": "CERESITA X 20 KG",
     "cat": "ferreteria",
     "unit": "unidad",
-    "price": 55557.6,
+    "price": 58303.72,
     "frac": false,
     "sinstock": false
   },
@@ -1066,7 +1066,7 @@
     "desc": "GUANTE PALMA ENGOMADA NITRILO ANTICORTANTE",
     "cat": "ferreteria",
     "unit": "unidad",
-    "price": 2928.8,
+    "price": 3000.0,
     "frac": false,
     "sinstock": false
   },
@@ -1129,7 +1129,7 @@
     "desc": "MEDIA SOMBRA VERDE 80% (2.10 MTS)",
     "cat": "ferreteria",
     "unit": "metro",
-    "price": 4879.85,
+    "price": 4900.0,
     "frac": true,
     "sinstock": false
   },
@@ -1156,7 +1156,7 @@
     "desc": "PINCEL TODO USO CERDA BLANCA  1/2\"    ESSAMET",
     "cat": "ferreteria",
     "unit": "unidad",
-    "price": 860.67,
+    "price": 900.0,
     "frac": false,
     "sinstock": false
   },
@@ -1237,7 +1237,7 @@
     "desc": "PUERTA PLACA MAD. PINO PARANA 700X20 I",
     "cat": "ferreteria",
     "unit": "unidad",
-    "price": 66080.0,
+    "price": 67958.0,
     "frac": false,
     "sinstock": false
   },
@@ -1246,7 +1246,7 @@
     "desc": "PUERTA PLACA MAD. PINO PARANA 800X20 D",
     "cat": "ferreteria",
     "unit": "unidad",
-    "price": 66080.0,
+    "price": 68180.52,
     "frac": false,
     "sinstock": false
   },
@@ -1588,7 +1588,7 @@
     "desc": "MEMBRANA LIQUIDA BLANCA X  1LT VENTO",
     "cat": "impermeabilizantes",
     "unit": "unidad",
-    "price": 6723.28,
+    "price": 6800.0,
     "frac": true,
     "sinstock": false
   },
@@ -4090,7 +4090,7 @@
     "desc": "PINTURA ASFALTICA X 1 LT. \"CLIPPERFLEX\"",
     "cat": "pinturas",
     "unit": "unidad",
-    "price": 6805.07,
+    "price": 7654.28,
     "frac": false,
     "sinstock": false
   },
