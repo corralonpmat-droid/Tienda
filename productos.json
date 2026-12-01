@@ -1228,7 +1228,7 @@
     "desc": "PUERTA PLACA MAD. PINO PARANA 700X20 D",
     "cat": "ferreteria",
     "unit": "unidad",
-    "price": 66080.0,
+    "price": 68180.0,
     "frac": false,
     "sinstock": false
   },
@@ -1237,7 +1237,7 @@
     "desc": "PUERTA PLACA MAD. PINO PARANA 700X20 I",
     "cat": "ferreteria",
     "unit": "unidad",
-    "price": 67958.0,
+    "price": 68180.0,
     "frac": false,
     "sinstock": false
   },
@@ -1246,7 +1246,7 @@
     "desc": "PUERTA PLACA MAD. PINO PARANA 800X20 D",
     "cat": "ferreteria",
     "unit": "unidad",
-    "price": 68180.52,
+    "price": 68180.0,
     "frac": false,
     "sinstock": false
   },
@@ -1255,7 +1255,7 @@
     "desc": "PUERTA PLACA MAD. PINO PARANA 800X20 I",
     "cat": "ferreteria",
     "unit": "unidad",
-    "price": 66080.0,
+    "price": 68180.0,
     "frac": false,
     "sinstock": false
   },
