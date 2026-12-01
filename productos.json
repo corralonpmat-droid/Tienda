@@ -4081,7 +4081,7 @@
     "desc": "PINTURA AL AGUA BLANCA \" VENTO \"",
     "cat": "pinturas",
     "unit": "unidad",
-    "price": 7466.53,
+    "price": 7500.0,
     "frac": true,
     "sinstock": false
   },
@@ -4153,7 +4153,7 @@
     "desc": "CANILLA METAL ESFERICA PALANCA 1/2  LT100 P ECO \"VALFORTE\"",
     "cat": "plomeria",
     "unit": "unidad",
-    "price": 6843.12,
+    "price": 7000.0,
     "frac": false,
     "sinstock": false
   },
@@ -4162,7 +4162,7 @@
     "desc": "CANILLA METAL ESFERICA PALANCA 1/2 \"VALFORTE\"",
     "cat": "plomeria",
     "unit": "unidad",
-    "price": 13479.23,
+    "price": 13500.0,
     "frac": false,
     "sinstock": false
   },
