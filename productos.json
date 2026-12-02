@@ -634,7 +634,7 @@
     "desc": "BALDE PLASTICO VOSS 2000",
     "cat": "ferreteria",
     "unit": "unidad",
-    "price": 4905.7,
+    "price": 4766.27,
     "frac": false,
     "sinstock": false
   },
@@ -4432,7 +4432,7 @@
     "desc": "MANGUERA RIEGO 1/2\" REFORZADA FAMA",
     "cat": "plomeria",
     "unit": "metro",
-    "price": 787.79,
+    "price": 819.31,
     "frac": true,
     "sinstock": false
   },
