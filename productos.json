@@ -1039,7 +1039,7 @@
     "desc": "FILTRO 20 CM. \"VOSS\"",
     "cat": "ferreteria",
     "unit": "unidad",
-    "price": 2873.57,
+    "price": 2900.0,
     "frac": false,
     "sinstock": false
   },
@@ -1048,7 +1048,7 @@
     "desc": "FILTRO 25 CM. \"VOSS\"",
     "cat": "ferreteria",
     "unit": "unidad",
-    "price": 3315.71,
+    "price": 3400.0,
     "frac": false,
     "sinstock": false
   },
