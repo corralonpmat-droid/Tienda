@@ -634,7 +634,7 @@
     "desc": "BALDE PLASTICO VOSS 2000",
     "cat": "ferreteria",
     "unit": "unidad",
-    "price": 4766.27,
+    "price": 4905.7,
     "frac": false,
     "sinstock": false
   },
@@ -859,7 +859,7 @@
     "desc": "DISCO CORTE MADERA 4.5\"  RHEIN",
     "cat": "ferreteria",
     "unit": "unidad",
-    "price": 15514.96,
+    "price": 16569.98,
     "frac": false,
     "sinstock": false
   },
@@ -886,7 +886,7 @@
     "desc": "DISCO DIAMANTADO 3 EN 1 SG/TB/C 4,5\" RHEIN",
     "cat": "ferreteria",
     "unit": "unidad",
-    "price": 10007.39,
+    "price": 10687.9,
     "frac": false,
     "sinstock": false
   },
@@ -895,7 +895,7 @@
     "desc": "DISCO DIAMANTADO 3 EN 1 SG/TB/C 7\" RHEIN",
     "cat": "ferreteria",
     "unit": "unidad",
-    "price": 23820.69,
+    "price": 25440.51,
     "frac": false,
     "sinstock": false
   },
@@ -904,7 +904,7 @@
     "desc": "DISCO DIAMANTADO CONTINUO 4.5\" RHEIN",
     "cat": "ferreteria",
     "unit": "unidad",
-    "price": 6331.34,
+    "price": 6761.88,
     "frac": false,
     "sinstock": false
   },
@@ -922,7 +922,7 @@
     "desc": "DISCO DIAMANTADO SEGMENTADO  LASER   4.5\" RHEIN",
     "cat": "ferreteria",
     "unit": "unidad",
-    "price": 7492.24,
+    "price": 8001.72,
     "frac": false,
     "sinstock": false
   },
@@ -931,7 +931,7 @@
     "desc": "DISCO DIAMANTADO SEGMENTADO  LASER   7\" RHEIN",
     "cat": "ferreteria",
     "unit": "unidad",
-    "price": 18619.55,
+    "price": 19885.69,
     "frac": false,
     "sinstock": false
   },
@@ -949,7 +949,7 @@
     "desc": "DISCO DIAMANTADO TURBO 4,5\" RHEIN",
     "cat": "ferreteria",
     "unit": "unidad",
-    "price": 8705.28,
+    "price": 9297.24,
     "frac": false,
     "sinstock": false
   },
@@ -958,7 +958,7 @@
     "desc": "DISCO DIAMANTADO TURBO 7\" RHEIN",
     "cat": "ferreteria",
     "unit": "unidad",
-    "price": 20842.46,
+    "price": 22259.75,
     "frac": false,
     "sinstock": false
   },
@@ -967,7 +967,7 @@
     "desc": "DISCO DIAMANTADO TURBO FINO 4.5\" ALIAFOR",
     "cat": "ferreteria",
     "unit": "unidad",
-    "price": 44321.81,
+    "price": 47180.92,
     "frac": false,
     "sinstock": false
   },
@@ -976,7 +976,7 @@
     "desc": "DISCO DIAMANTADO TURBO FINO 7\" ALIAFOR",
     "cat": "ferreteria",
     "unit": "unidad",
-    "price": 90406.12,
+    "price": 96238.01,
     "frac": false,
     "sinstock": false
   },
@@ -1021,7 +1021,7 @@
     "desc": "ESPUMA  POLIURETANO HOMEY 500 ML",
     "cat": "ferreteria",
     "unit": "unidad",
-    "price": 10170.49,
+    "price": 10826.57,
     "frac": false,
     "sinstock": false
   },
@@ -1030,7 +1030,7 @@
     "desc": "ESPUMA  POLIURETANO HOMEY 750 ML",
     "cat": "ferreteria",
     "unit": "unidad",
-    "price": 14140.49,
+    "price": 15052.66,
     "frac": false,
     "sinstock": false
   },
@@ -1039,7 +1039,7 @@
     "desc": "FILTRO 20 CM. \"VOSS\"",
     "cat": "ferreteria",
     "unit": "unidad",
-    "price": 2900.0,
+    "price": 2873.57,
     "frac": false,
     "sinstock": false
   },
@@ -1048,7 +1048,7 @@
     "desc": "FILTRO 25 CM. \"VOSS\"",
     "cat": "ferreteria",
     "unit": "unidad",
-    "price": 3400.0,
+    "price": 3315.71,
     "frac": false,
     "sinstock": false
   },
@@ -1156,7 +1156,7 @@
     "desc": "PINCEL TODO USO CERDA BLANCA  1/2\"    ESSAMET",
     "cat": "ferreteria",
     "unit": "unidad",
-    "price": 900.0,
+    "price": 919.2,
     "frac": false,
     "sinstock": false
   },
@@ -1165,7 +1165,7 @@
     "desc": "PINCEL TODO USO CERDA BLANCA  3/4\"    ESSAMET",
     "cat": "ferreteria",
     "unit": "unidad",
-    "price": 1013.75,
+    "price": 1082.69,
     "frac": false,
     "sinstock": false
   },
@@ -1174,7 +1174,7 @@
     "desc": "PINCEL TODO USO CERDA BLANCA 1\"       ESSAMET",
     "cat": "ferreteria",
     "unit": "unidad",
-    "price": 1133.25,
+    "price": 1210.3,
     "frac": false,
     "sinstock": false
   },
@@ -1183,7 +1183,7 @@
     "desc": "PINCEL TODO USO CERDA BLANCA 11/2\"  ESSAMET",
     "cat": "ferreteria",
     "unit": "unidad",
-    "price": 1500.14,
+    "price": 1602.16,
     "frac": false,
     "sinstock": false
   },
@@ -1192,7 +1192,7 @@
     "desc": "PINCEL TODO USO CERDA BLANCA 2\"  ESSAMET",
     "cat": "ferreteria",
     "unit": "unidad",
-    "price": 1968.51,
+    "price": 2102.36,
     "frac": false,
     "sinstock": false
   },
@@ -1201,7 +1201,7 @@
     "desc": "PINCEL TODO USO CERDA BLANCA 21/2\"   ESSAMET",
     "cat": "ferreteria",
     "unit": "unidad",
-    "price": 2560.69,
+    "price": 2734.82,
     "frac": false,
     "sinstock": false
   },
@@ -1210,7 +1210,7 @@
     "desc": "PINCEL TODO USO CERDA BLANCA 3\"       ESSAMET",
     "cat": "ferreteria",
     "unit": "unidad",
-    "price": 3203.32,
+    "price": 3421.15,
     "frac": false,
     "sinstock": false
   },
@@ -1219,7 +1219,7 @@
     "desc": "PINCEL TODO USO CERDA BLANCA 4\"       ESSAMET",
     "cat": "ferreteria",
     "unit": "unidad",
-    "price": 4776.72,
+    "price": 5101.55,
     "frac": false,
     "sinstock": false
   },
@@ -1327,7 +1327,7 @@
     "desc": "TERRAJA PVC 1/2-3/4-1\" SANOGAS",
     "cat": "ferreteria",
     "unit": "unidad",
-    "price": 40306.94,
+    "price": 42725.36,
     "frac": false,
     "sinstock": false
   },
