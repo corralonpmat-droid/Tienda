@@ -22,7 +22,7 @@
     "desc": "ALAMBRE GALVANIZADO N° 20",
     "cat": "alambres",
     "unit": "100 g",
-    "price": 1162.64,
+    "price": 1229.72,
     "frac": true,
     "sinstock": false
   },
@@ -193,7 +193,7 @@
     "desc": "CEMENTO BLANCO X KG. PREGO",
     "cat": "cemento",
     "unit": "unidad",
-    "price": 3203.65,
+    "price": 3428.16,
     "frac": true,
     "sinstock": false
   },
@@ -589,7 +589,7 @@
     "desc": "ACEITE P/MADERA LINO X LT. S10",
     "cat": "ferreteria",
     "unit": "unidad",
-    "price": 5103.71,
+    "price": 5379.39,
     "frac": true,
     "sinstock": false
   },
@@ -1273,7 +1273,7 @@
     "desc": "REGULADOR P/GAS X 2.0 MT  R/BRONCE",
     "cat": "ferreteria",
     "unit": "unidad",
-    "price": 16460.11,
+    "price": 16500.0,
     "frac": false,
     "sinstock": false
   },
@@ -1309,7 +1309,7 @@
     "desc": "SOPAPA COCINA 50 ERREDE",
     "cat": "ferreteria",
     "unit": "unidad",
-    "price": 6500.0,
+    "price": 6412.99,
     "frac": false,
     "sinstock": false
   },
@@ -1336,7 +1336,7 @@
     "desc": "THINNER SELLO DE ORO X 900CC \"S10\"",
     "cat": "ferreteria",
     "unit": "unidad",
-    "price": 6774.31,
+    "price": 7323.46,
     "frac": true,
     "sinstock": false
   },
@@ -1345,7 +1345,7 @@
     "desc": "THINNER X 0,90 LT. ENVASADO \"S10\"",
     "cat": "ferreteria",
     "unit": "unidad",
-    "price": 5738.49,
+    "price": 6096.71,
     "frac": true,
     "sinstock": false
   },
@@ -1552,7 +1552,7 @@
     "desc": "MEMBRANA ASFALTICA 3 MM LAMIPLAST 25KG VERDE",
     "cat": "impermeabilizantes",
     "unit": "unidad",
-    "price": 70305.73,
+    "price": 96190.2,
     "frac": false,
     "sinstock": false
   },
@@ -1561,7 +1561,7 @@
     "desc": "MEMBRANA ASFALTICA 4 MM LAMIPLAST 35KG AMARILLO",
     "cat": "impermeabilizantes",
     "unit": "unidad",
-    "price": 104539.69,
+    "price": 117540.29,
     "frac": false,
     "sinstock": false
   },
@@ -1588,7 +1588,7 @@
     "desc": "MEMBRANA LIQUIDA BLANCA X  1LT VENTO",
     "cat": "impermeabilizantes",
     "unit": "unidad",
-    "price": 6800.0,
+    "price": 7079.58,
     "frac": true,
     "sinstock": false
   },
@@ -1597,7 +1597,7 @@
     "desc": "MEMBRANA LIQUIDA BLANCA X  4LTS VENTO",
     "cat": "impermeabilizantes",
     "unit": "unidad",
-    "price": 23662.3,
+    "price": 24918.72,
     "frac": false,
     "sinstock": false
   },
@@ -1606,7 +1606,7 @@
     "desc": "MEMBRANA LIQUIDA BLANCA X 10 LTS VENTO",
     "cat": "impermeabilizantes",
     "unit": "unidad",
-    "price": 51665.26,
+    "price": 53359.35,
     "frac": false,
     "sinstock": false
   },
@@ -1615,7 +1615,7 @@
     "desc": "MEMBRANA LIQUIDA BLANCA X 20 LTS VENTO",
     "cat": "impermeabilizantes",
     "unit": "unidad",
-    "price": 103673.44,
+    "price": 109341.4,
     "frac": false,
     "sinstock": false
   },
@@ -1624,7 +1624,7 @@
     "desc": "BUJE FU 1 1/4\" X 1\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 904.28,
+    "price": 940.45,
     "frac": false,
     "sinstock": false
   },
@@ -1633,7 +1633,7 @@
     "desc": "BUJE FU 1\" X 1/2\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 890.66,
+    "price": 926.3,
     "frac": false,
     "sinstock": false
   },
@@ -1642,7 +1642,7 @@
     "desc": "BUJE FU 1\" X 3/4\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 651.96,
+    "price": 678.04,
     "frac": false,
     "sinstock": false
   },
@@ -1651,7 +1651,7 @@
     "desc": "BUJE FU 3/4 X 1/2\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 515.25,
+    "price": 535.87,
     "frac": false,
     "sinstock": false
   },
@@ -1660,7 +1660,7 @@
     "desc": "CAÑO HIDRO 3  1\" ",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "entero",
-    "price": 36141.99,
+    "price": 37587.67,
     "frac": false,
     "sinstock": false
   },
@@ -1669,7 +1669,7 @@
     "desc": "CAÑO HIDRO 3 1/2\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "entero x 6 mts",
-    "price": 15887.79,
+    "price": 16523.3,
     "frac": false,
     "sinstock": false
   },
@@ -1678,7 +1678,7 @@
     "desc": "CAÑO HIDRO 3 3/4\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "entero x 6 mts",
-    "price": 23845.3,
+    "price": 24799.1,
     "frac": false,
     "sinstock": false
   },
@@ -1687,7 +1687,7 @@
     "desc": "CAÑO HIDRO 3 X 1 1/4\" ",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "entero",
-    "price": 56729.01,
+    "price": 58998.17,
     "frac": false,
     "sinstock": false
   },
@@ -1696,7 +1696,7 @@
     "desc": "CODO FU 45° HH 1\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 2315.8,
+    "price": 2408.43,
     "frac": false,
     "sinstock": false
   },
@@ -1705,7 +1705,7 @@
     "desc": "CODO FU 45° HH 1/2\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 1228.14,
+    "price": 1277.27,
     "frac": false,
     "sinstock": false
   },
@@ -1714,7 +1714,7 @@
     "desc": "CODO FU 45° HH 3/4\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 1551.36,
+    "price": 1613.41,
     "frac": false,
     "sinstock": false
   },
@@ -1723,7 +1723,7 @@
     "desc": "CODO FU 45° MH 1/2\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 1471.28,
+    "price": 1530.14,
     "frac": false,
     "sinstock": false
   },
@@ -1732,7 +1732,7 @@
     "desc": "CODO FU 45° MH 3/4\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 1858.47,
+    "price": 1932.81,
     "frac": false,
     "sinstock": false
   },
@@ -1741,7 +1741,7 @@
     "desc": "CODO FU 90° HH 1\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 1445.95,
+    "price": 1503.78,
     "frac": false,
     "sinstock": false
   },
@@ -1750,7 +1750,7 @@
     "desc": "CODO FU 90° HH 1/2\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 597.65,
+    "price": 621.55,
     "frac": false,
     "sinstock": false
   },
@@ -1759,7 +1759,7 @@
     "desc": "CODO FU 90° HH 3/4\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 949.83,
+    "price": 987.82,
     "frac": false,
     "sinstock": false
   },
@@ -1768,7 +1768,7 @@
     "desc": "CODO FU 90° HH 3/4\" x 1/2\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 1399.33,
+    "price": 1455.31,
     "frac": false,
     "sinstock": false
   },
@@ -1777,7 +1777,7 @@
     "desc": "CODO FU 90° HH H3 1\" X 3/4\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 2150.96,
+    "price": 2237.0,
     "frac": false,
     "sinstock": false
   },
@@ -1786,7 +1786,7 @@
     "desc": "CODO FU 90° HH R/METAL 1\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 8938.2,
+    "price": 9295.73,
     "frac": false,
     "sinstock": false
   },
@@ -1795,7 +1795,7 @@
     "desc": "CODO FU 90° HH R/METAL 1\" x 3/4\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 7606.36,
+    "price": 7910.62,
     "frac": false,
     "sinstock": false
   },
@@ -1804,7 +1804,7 @@
     "desc": "CODO FU 90° HH R/METAL 1/2\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 3069.79,
+    "price": 3192.58,
     "frac": false,
     "sinstock": false
   },
@@ -1813,7 +1813,7 @@
     "desc": "CODO FU 90° HH R/METAL 1/2\" X  3/8\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 4455.57,
+    "price": 4633.79,
     "frac": false,
     "sinstock": false
   },
@@ -1822,7 +1822,7 @@
     "desc": "CODO FU 90° HH R/METAL 3/4\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 4598.98,
+    "price": 4782.95,
     "frac": false,
     "sinstock": false
   },
@@ -1831,7 +1831,7 @@
     "desc": "CODO FU 90° HH R/METAL 3/4\" x 1/2\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 5129.68,
+    "price": 5334.86,
     "frac": false,
     "sinstock": false
   },
@@ -1840,7 +1840,7 @@
     "desc": "CODO FU 90° HH R/METAL PROLONG. 1/2\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 4947.63,
+    "price": 5145.54,
     "frac": false,
     "sinstock": false
   },
@@ -1849,7 +1849,7 @@
     "desc": "CODO FU 90° HH R/PVC 1\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 2799.34,
+    "price": 2911.31,
     "frac": false,
     "sinstock": false
   },
@@ -1858,7 +1858,7 @@
     "desc": "CODO FU 90° HH R/PVC 1/2\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 1124.63,
+    "price": 1169.61,
     "frac": false,
     "sinstock": false
   },
@@ -1867,7 +1867,7 @@
     "desc": "CODO FU 90° HH R/PVC 3/4\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 1813.94,
+    "price": 1886.49,
     "frac": false,
     "sinstock": false
   },
@@ -1876,7 +1876,7 @@
     "desc": "CODO FU 90° MH R/METAL 1\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 15745.05,
+    "price": 16374.85,
     "frac": false,
     "sinstock": false
   },
@@ -1885,7 +1885,7 @@
     "desc": "CODO FU 90° MH R/METAL 1/2\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 4042.8,
+    "price": 4204.51,
     "frac": false,
     "sinstock": false
   },
@@ -1894,7 +1894,7 @@
     "desc": "CODO FU 90° MH R/METAL 3/4",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 6795.8,
+    "price": 7067.64,
     "frac": false,
     "sinstock": false
   },
@@ -1903,7 +1903,7 @@
     "desc": "CODO FU 90° MH R/METAL 3/4\" x 1/2\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 6594.68,
+    "price": 6858.47,
     "frac": false,
     "sinstock": false
   },
@@ -1912,7 +1912,7 @@
     "desc": "CUPLA FU HH 1\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 1134.79,
+    "price": 1180.18,
     "frac": false,
     "sinstock": false
   },
@@ -1921,7 +1921,7 @@
     "desc": "CUPLA FU HH 1\" x 1/2\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 2881.11,
+    "price": 2996.37,
     "frac": false,
     "sinstock": false
   },
@@ -1930,7 +1930,7 @@
     "desc": "CUPLA FU HH 1\" x 3/4\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 2437.26,
+    "price": 2534.74,
     "frac": false,
     "sinstock": false
   },
@@ -1939,7 +1939,7 @@
     "desc": "CUPLA FU HH 1/2\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 462.27,
+    "price": 480.76,
     "frac": false,
     "sinstock": false
   },
@@ -1948,7 +1948,7 @@
     "desc": "CUPLA FU HH 1/2\" x 3/8\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 1099.65,
+    "price": 1143.64,
     "frac": false,
     "sinstock": false
   },
@@ -1957,7 +1957,7 @@
     "desc": "CUPLA FU HH 3/4\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 779.89,
+    "price": 811.09,
     "frac": false,
     "sinstock": false
   },
@@ -1966,7 +1966,7 @@
     "desc": "CUPLA FU HH 3/4\" x 1/2\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 1104.19,
+    "price": 1148.37,
     "frac": false,
     "sinstock": false
   },
@@ -1975,7 +1975,7 @@
     "desc": "CUPLA FU HH R/ METAL 1/2\" x 3/8\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 3172.54,
+    "price": 3299.44,
     "frac": false,
     "sinstock": false
   },
@@ -1984,7 +1984,7 @@
     "desc": "CUPLA FU HH ROSCA METAL 1\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 7672.69,
+    "price": 7979.59,
     "frac": false,
     "sinstock": false
   },
@@ -1993,7 +1993,7 @@
     "desc": "CUPLA FU HH ROSCA METAL 1/2\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 3069.6,
+    "price": 3192.39,
     "frac": false,
     "sinstock": false
   },
@@ -2002,7 +2002,7 @@
     "desc": "CUPLA FU HH ROSCA METAL 3/4 x1/2",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 4443.8,
+    "price": 4621.55,
     "frac": false,
     "sinstock": false
   },
@@ -2011,7 +2011,7 @@
     "desc": "CUPLA FU HH ROSCA METAL 3/4\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 4473.39,
+    "price": 4652.33,
     "frac": false,
     "sinstock": false
   },
@@ -2020,7 +2020,7 @@
     "desc": "CUPLA FU HH ROSCA PVC 1\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 2194.13,
+    "price": 2281.9,
     "frac": false,
     "sinstock": false
   },
@@ -2029,7 +2029,7 @@
     "desc": "CUPLA FU HH ROSCA PVC 1/2\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 805.22,
+    "price": 837.43,
     "frac": false,
     "sinstock": false
   },
@@ -2038,7 +2038,7 @@
     "desc": "CUPLA FU HH ROSCA PVC 3/4\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 1392.55,
+    "price": 1448.25,
     "frac": false,
     "sinstock": false
   },
@@ -2047,7 +2047,7 @@
     "desc": "CUPLA FU M ROSCA PVC 1\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 2277.38,
+    "price": 2368.48,
     "frac": false,
     "sinstock": false
   },
@@ -2056,7 +2056,7 @@
     "desc": "CUPLA FU M ROSCA PVC 1/2\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 903.52,
+    "price": 939.65,
     "frac": false,
     "sinstock": false
   },
@@ -2065,7 +2065,7 @@
     "desc": "CUPLA FU M ROSCA PVC 3/4\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 1592.3,
+    "price": 1656.0,
     "frac": false,
     "sinstock": false
   },
@@ -2074,7 +2074,7 @@
     "desc": "CUPLA FU MH ROSCA METAL 1\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 9718.3,
+    "price": 10107.02,
     "frac": false,
     "sinstock": false
   },
@@ -2083,7 +2083,7 @@
     "desc": "CUPLA FU MH ROSCA METAL 1/2\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 4008.43,
+    "price": 4168.77,
     "frac": false,
     "sinstock": false
   },
@@ -2092,7 +2092,7 @@
     "desc": "CUPLA FU MH ROSCA METAL 3/4",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 5815.35,
+    "price": 6047.97,
     "frac": false,
     "sinstock": false
   },
@@ -2101,7 +2101,7 @@
     "desc": "CURVA FU 90° HH 1\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 2900.97,
+    "price": 3017.0,
     "frac": false,
     "sinstock": false
   },
@@ -2110,7 +2110,7 @@
     "desc": "CURVA FU 90° HH 1/2\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 1447.87,
+    "price": 1505.79,
     "frac": false,
     "sinstock": false
   },
@@ -2119,7 +2119,7 @@
     "desc": "CURVA FU 90° HH 3/4\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 2045.19,
+    "price": 2127.01,
     "frac": false,
     "sinstock": false
   },
@@ -2128,7 +2128,7 @@
     "desc": "LLAVE DE PASO CROMO 1\" FUSION",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 21362.52,
+    "price": 22217.02,
     "frac": false,
     "sinstock": false
   },
@@ -2137,7 +2137,7 @@
     "desc": "LLAVE DE PASO CROMO 1/2\" FUSION",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 17516.88,
+    "price": 18217.57,
     "frac": false,
     "sinstock": false
   },
@@ -2146,7 +2146,7 @@
     "desc": "LLAVE DE PASO CROMO 3/4\" FUSION",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 18413.02,
+    "price": 19149.55,
     "frac": false,
     "sinstock": false
   },
@@ -2155,7 +2155,7 @@
     "desc": "SOBREPASO FU 1\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 5065.68,
+    "price": 5268.31,
     "frac": false,
     "sinstock": false
   },
@@ -2164,7 +2164,7 @@
     "desc": "SOBREPASO FU 1/2 \"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 2864.06,
+    "price": 2978.62,
     "frac": false,
     "sinstock": false
   },
@@ -2173,7 +2173,7 @@
     "desc": "SOBREPASO FU 3/4",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 3456.65,
+    "price": 3594.91,
     "frac": false,
     "sinstock": false
   },
@@ -2182,7 +2182,7 @@
     "desc": "SOBREPASO FU CORTO INYECT. 1/2",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 2127.31,
+    "price": 2212.41,
     "frac": false,
     "sinstock": false
   },
@@ -2191,7 +2191,7 @@
     "desc": "SOBREPASO FU CORTO INYECT. 3/4",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 3080.76,
+    "price": 3204.0,
     "frac": false,
     "sinstock": false
   },
@@ -2200,7 +2200,7 @@
     "desc": "TAPA FU 1\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 1866.36,
+    "price": 1941.01,
     "frac": false,
     "sinstock": false
   },
@@ -2209,7 +2209,7 @@
     "desc": "TAPA FU 1/2\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 546.76,
+    "price": 568.63,
     "frac": false,
     "sinstock": false
   },
@@ -2218,7 +2218,7 @@
     "desc": "TAPA FU 3/4\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 1076.42,
+    "price": 1119.47,
     "frac": false,
     "sinstock": false
   },
@@ -2227,7 +2227,7 @@
     "desc": "TEE FU 1\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 2173.82,
+    "price": 2260.77,
     "frac": false,
     "sinstock": false
   },
@@ -2236,7 +2236,7 @@
     "desc": "TEE FU 1\" X 1/2\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 2799.65,
+    "price": 2911.63,
     "frac": false,
     "sinstock": false
   },
@@ -2245,7 +2245,7 @@
     "desc": "TEE FU 1\"X 3/4\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 2799.65,
+    "price": 2911.63,
     "frac": false,
     "sinstock": false
   },
@@ -2254,7 +2254,7 @@
     "desc": "TEE FU 1/2\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 750.2,
+    "price": 780.21,
     "frac": false,
     "sinstock": false
   },
@@ -2263,7 +2263,7 @@
     "desc": "TEE FU 3/4\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 1468.94,
+    "price": 1527.7,
     "frac": false,
     "sinstock": false
   },
@@ -2272,7 +2272,7 @@
     "desc": "TEE FU 3/4\" x 1/2\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 1671.54,
+    "price": 1738.4,
     "frac": false,
     "sinstock": false
   },
@@ -2281,7 +2281,7 @@
     "desc": "TEE FU HH R/METAL PROLONG. 3/4\" X 1/2\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 6767.98,
+    "price": 7038.7,
     "frac": false,
     "sinstock": false
   },
@@ -2290,7 +2290,7 @@
     "desc": "TEE FU ROSCA METAL 1\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 9466.93,
+    "price": 9845.62,
     "frac": false,
     "sinstock": false
   },
@@ -2299,7 +2299,7 @@
     "desc": "TEE FU ROSCA METAL 1\" x 1/2\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 7859.08,
+    "price": 8173.44,
     "frac": false,
     "sinstock": false
   },
@@ -2308,7 +2308,7 @@
     "desc": "TEE FU ROSCA METAL 1\" x 3/4\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 8326.35,
+    "price": 8659.4,
     "frac": false,
     "sinstock": false
   },
@@ -2317,7 +2317,7 @@
     "desc": "TEE FU ROSCA METAL 1/2\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 4792.45,
+    "price": 4984.15,
     "frac": false,
     "sinstock": false
   },
@@ -2326,7 +2326,7 @@
     "desc": "TEE FU ROSCA METAL 3/4\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 6519.13,
+    "price": 6779.91,
     "frac": false,
     "sinstock": false
   },
@@ -2335,7 +2335,7 @@
     "desc": "TEE FU ROSCA METAL 3/4\" x 1/2\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 5528.65,
+    "price": 5749.8,
     "frac": false,
     "sinstock": false
   },
@@ -2344,7 +2344,7 @@
     "desc": "TEE FU ROSCA PVC 1\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 3808.03,
+    "price": 3960.35,
     "frac": false,
     "sinstock": false
   },
@@ -2353,7 +2353,7 @@
     "desc": "TEE FU ROSCA PVC 1/2\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 1766.52,
+    "price": 1837.17,
     "frac": false,
     "sinstock": false
   },
@@ -2362,7 +2362,7 @@
     "desc": "TEE FU ROSCA PVC 3/4\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 2632.25,
+    "price": 2737.54,
     "frac": false,
     "sinstock": false
   },
@@ -2371,7 +2371,7 @@
     "desc": "UNION DOBLE FU HH 1\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 6984.39,
+    "price": 7263.77,
     "frac": false,
     "sinstock": false
   },
@@ -2380,7 +2380,7 @@
     "desc": "UNION DOBLE FU HH 1/2\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 4338.7,
+    "price": 4512.26,
     "frac": false,
     "sinstock": false
   },
@@ -2389,7 +2389,7 @@
     "desc": "UNION DOBLE FU HH 3/4\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 5066.69,
+    "price": 5269.36,
     "frac": false,
     "sinstock": false
   },
@@ -2398,7 +2398,7 @@
     "desc": "VALVULA ESFERICA EMBUTIR 1/2\" CAPUCHON CROMO",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 25943.54,
+    "price": 26981.28,
     "frac": false,
     "sinstock": false
   },
@@ -2407,7 +2407,7 @@
     "desc": "VALVULA ESFERICA EMBUTIR 3/4\" CAPUCHON CROMO",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 31809.09,
+    "price": 33081.46,
     "frac": false,
     "sinstock": false
   },
@@ -2416,7 +2416,7 @@
     "desc": "VALVULA ESFERICA FU DBL MEDIA UNION 1/2\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 20494.45,
+    "price": 21314.23,
     "frac": false,
     "sinstock": false
   },
@@ -2425,7 +2425,7 @@
     "desc": "VALVULA ESFERICA FU DBL MEDIA UNION 3/4\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 25543.01,
+    "price": 26564.72,
     "frac": false,
     "sinstock": false
   },
@@ -2434,7 +2434,7 @@
     "desc": "VALVULA ESFERICA FU EMB 1\" MAN C/CAMPANA",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 36380.68,
+    "price": 37835.91,
     "frac": false,
     "sinstock": false
   },
@@ -2443,7 +2443,7 @@
     "desc": "VALVULA ESFERICA FU EMB 1/2\" MAN C/CAMPANA",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 25984.95,
+    "price": 27024.35,
     "frac": false,
     "sinstock": false
   },
@@ -2452,7 +2452,7 @@
     "desc": "VALVULA ESFERICA FU EMB 3/4\" MAN C/CAMPANA",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 29187.01,
+    "price": 30354.49,
     "frac": false,
     "sinstock": false
   },
@@ -2461,7 +2461,7 @@
     "desc": "VALVULA ESFERICA FU PALANCA 1\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 29213.18,
+    "price": 30381.71,
     "frac": false,
     "sinstock": false
   },
@@ -2470,7 +2470,7 @@
     "desc": "VALVULA ESFERICA FU PALANCA 1/2\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 16420.81,
+    "price": 17077.63,
     "frac": false,
     "sinstock": false
   },
@@ -2479,7 +2479,7 @@
     "desc": "VALVULA ESFERICA FU PALANCA 3/4\"",
     "cat": "instalacion-de-agua-a-fusion-rojo",
     "unit": "unidad",
-    "price": 20695.24,
+    "price": 21523.05,
     "frac": false,
     "sinstock": false
   },
@@ -3622,7 +3622,7 @@
     "desc": "SELLAROSCA HIDRO 3 X 125 CC",
     "cat": "instalacion-de-agua-a-rosca",
     "unit": "unidad",
-    "price": 7924.78,
+    "price": 8083.3,
     "frac": false,
     "sinstock": false
   },
@@ -3631,7 +3631,7 @@
     "desc": "SELLAROSCA HIDRO 3 X 25 CC",
     "cat": "instalacion-de-agua-a-rosca",
     "unit": "unidad",
-    "price": 2841.21,
+    "price": 2898.04,
     "frac": false,
     "sinstock": false
   },
@@ -3640,7 +3640,7 @@
     "desc": "SELLAROSCA HIDRO 3 X 50 CC",
     "cat": "instalacion-de-agua-a-rosca",
     "unit": "unidad",
-    "price": 4992.86,
+    "price": 5092.73,
     "frac": false,
     "sinstock": false
   },
@@ -3883,7 +3883,7 @@
     "desc": "AGUARRAS X 900CC \"SOLAR\"",
     "cat": "pinturas",
     "unit": "unidad",
-    "price": 3701.71,
+    "price": 3912.33,
     "frac": true,
     "sinstock": false
   },
@@ -3892,7 +3892,7 @@
     "desc": "BARNIZ X 1 LT VENTO",
     "cat": "pinturas",
     "unit": "unidad",
-    "price": 11948.42,
+    "price": 12471.03,
     "frac": true,
     "sinstock": false
   },
@@ -3901,7 +3901,7 @@
     "desc": "BARNIZ X 1/2 LT VENTO",
     "cat": "pinturas",
     "unit": "unidad",
-    "price": 7166.91,
+    "price": 7530.42,
     "frac": true,
     "sinstock": false
   },
@@ -3910,7 +3910,7 @@
     "desc": "CONVERTIDOR X 1 LT. NEGRO \"VENTO\"",
     "cat": "pinturas",
     "unit": "unidad",
-    "price": 13443.9,
+    "price": 14397.31,
     "frac": true,
     "sinstock": false
   },
@@ -3928,7 +3928,7 @@
     "desc": "CONVERTIDOR X 1/2 LT. NEGRO  \"VENTO\"",
     "cat": "pinturas",
     "unit": "unidad",
-    "price": 7802.97,
+    "price": 8366.26,
     "frac": true,
     "sinstock": false
   },
@@ -3937,7 +3937,7 @@
     "desc": "CONVERTIDOR X 4 LTS. NEGRO \"VENTO\"",
     "cat": "pinturas",
     "unit": "unidad",
-    "price": 49045.89,
+    "price": 53501.96,
     "frac": false,
     "sinstock": false
   },
@@ -3946,7 +3946,7 @@
     "desc": "ENDUIDO PLASTICO X  1 LT. \"VENTO\"",
     "cat": "pinturas",
     "unit": "unidad",
-    "price": 4577.4,
+    "price": 4801.44,
     "frac": true,
     "sinstock": false
   },
@@ -3955,7 +3955,7 @@
     "desc": "ENDUIDO PLASTICO X  4 LTS. \"VENTO\"",
     "cat": "pinturas",
     "unit": "unidad",
-    "price": 14097.75,
+    "price": 14831.25,
     "frac": false,
     "sinstock": false
   },
@@ -3964,7 +3964,7 @@
     "desc": "ENDUIDO PLASTICO X 10 LTS. \"VENTO\"",
     "cat": "pinturas",
     "unit": "unidad",
-    "price": 31368.64,
+    "price": 32962.39,
     "frac": false,
     "sinstock": false
   },
@@ -3973,7 +3973,7 @@
     "desc": "ENDUIDO PLASTICO X 20 LTS. \"VENTO\"",
     "cat": "pinturas",
     "unit": "unidad",
-    "price": 59734.21,
+    "price": 62741.42,
     "frac": false,
     "sinstock": false
   },
@@ -3982,7 +3982,7 @@
     "desc": "ESMALTE SINTETICO X 1 LT. BLANCO VENTO\"",
     "cat": "pinturas",
     "unit": "unidad",
-    "price": 12529.55,
+    "price": 13381.72,
     "frac": true,
     "sinstock": false
   },
@@ -3991,7 +3991,7 @@
     "desc": "ESMALTE SINTETICO X 1/2 LT. BLANCO VENTO",
     "cat": "pinturas",
     "unit": "unidad",
-    "price": 7261.43,
+    "price": 7732.91,
     "frac": true,
     "sinstock": false
   },
@@ -4000,7 +4000,7 @@
     "desc": "FIJADOR SELLADOR X  1 LT. \"VENTO\"",
     "cat": "pinturas",
     "unit": "unidad",
-    "price": 4440.85,
+    "price": 4666.09,
     "frac": true,
     "sinstock": false
   },
@@ -4009,7 +4009,7 @@
     "desc": "FIJADOR SELLADOR X  4 LTS. \"VENTO\"",
     "cat": "pinturas",
     "unit": "unidad",
-    "price": 13550.26,
+    "price": 14851.18,
     "frac": false,
     "sinstock": false
   },
@@ -4018,7 +4018,7 @@
     "desc": "FIJADOR SELLADOR X 10 LTS. \"VENTO\"",
     "cat": "pinturas",
     "unit": "unidad",
-    "price": 30886.52,
+    "price": 32503.35,
     "frac": false,
     "sinstock": false
   },
@@ -4027,7 +4027,7 @@
     "desc": "IMPREGNANTE BRILLANTE X 1 LT. ALGARROBO \"VENTO\"",
     "cat": "pinturas",
     "unit": "unidad",
-    "price": 12042.26,
+    "price": 13153.22,
     "frac": true,
     "sinstock": false
   },
@@ -4036,7 +4036,7 @@
     "desc": "IMPREGNANTE BRILLANTE X 1 LT. NOGAL \"VENTO\"",
     "cat": "pinturas",
     "unit": "unidad",
-    "price": 12042.26,
+    "price": 13153.22,
     "frac": true,
     "sinstock": false
   },
@@ -4045,7 +4045,7 @@
     "desc": "LATEX EXTERIOR X 10 LTS. \"VENTO\"",
     "cat": "pinturas",
     "unit": "unidad",
-    "price": 53571.67,
+    "price": 56498.91,
     "frac": false,
     "sinstock": false
   },
@@ -4054,7 +4054,7 @@
     "desc": "LATEX INTERIOR X  1 LT. \"SOLAR\"",
     "cat": "pinturas",
     "unit": "unidad",
-    "price": 4730.04,
+    "price": 4969.34,
     "frac": true,
     "sinstock": false
   },
@@ -4063,7 +4063,7 @@
     "desc": "LATEX INTERIOR X  4 LTS. \"SOLAR\"",
     "cat": "pinturas",
     "unit": "unidad",
-    "price": 14952.45,
+    "price": 15733.76,
     "frac": false,
     "sinstock": false
   },
@@ -4072,7 +4072,7 @@
     "desc": "LATEX INTERIOR X 10 LTS. \"SOLAR\"",
     "cat": "pinturas",
     "unit": "unidad",
-    "price": 32827.5,
+    "price": 34538.1,
     "frac": false,
     "sinstock": false
   },
@@ -4081,7 +4081,7 @@
     "desc": "PINTURA AL AGUA BLANCA \" VENTO \"",
     "cat": "pinturas",
     "unit": "unidad",
-    "price": 7500.0,
+    "price": 7841.56,
     "frac": true,
     "sinstock": false
   },
@@ -4126,7 +4126,7 @@
     "desc": "ADHESIVO PVC  60 c.c. LOSUNG",
     "cat": "plomeria",
     "unit": "unidad",
-    "price": 4767.84,
+    "price": 5006.23,
     "frac": false,
     "sinstock": false
   },
@@ -4135,7 +4135,7 @@
     "desc": "ADHESIVO PVC 125 c.c. LOSUNG",
     "cat": "plomeria",
     "unit": "unidad",
-    "price": 10751.42,
+    "price": 11288.99,
     "frac": false,
     "sinstock": false
   },
@@ -4153,7 +4153,7 @@
     "desc": "CANILLA METAL ESFERICA PALANCA 1/2  LT100 P ECO \"VALFORTE\"",
     "cat": "plomeria",
     "unit": "unidad",
-    "price": 7000.0,
+    "price": 6843.12,
     "frac": false,
     "sinstock": false
   },
@@ -4162,7 +4162,7 @@
     "desc": "CANILLA METAL ESFERICA PALANCA 1/2 \"VALFORTE\"",
     "cat": "plomeria",
     "unit": "unidad",
-    "price": 13500.0,
+    "price": 13479.23,
     "frac": false,
     "sinstock": false
   },
@@ -4198,7 +4198,7 @@
     "desc": "CAÑO AW 4 M x 110",
     "cat": "plomeria",
     "unit": "unidad",
-    "price": 34460.72,
+    "price": 36063.13,
     "frac": false,
     "sinstock": false
   },
@@ -4207,7 +4207,7 @@
     "desc": "CAÑO AW 4 M x 50",
     "cat": "plomeria",
     "unit": "unidad",
-    "price": 14620.56,
+    "price": 15300.41,
     "frac": false,
     "sinstock": false
   },
@@ -4216,7 +4216,7 @@
     "desc": "CAÑO AW 4 M x 63",
     "cat": "plomeria",
     "unit": "unidad",
-    "price": 18631.9,
+    "price": 19498.29,
     "frac": false,
     "sinstock": false
   },
@@ -4225,7 +4225,7 @@
     "desc": "CAÑO PVC 040  \"BOSTICO\"",
     "cat": "plomeria",
     "unit": "entero x 4 mts",
-    "price": 9684.82,
+    "price": 10169.06,
     "frac": false,
     "sinstock": false
   },
@@ -4234,7 +4234,7 @@
     "desc": "CAÑO PVC 050 \"BOSTICO\"",
     "cat": "plomeria",
     "unit": "entero x 4 mts",
-    "price": 12504.39,
+    "price": 13129.61,
     "frac": false,
     "sinstock": false
   },
@@ -4243,7 +4243,7 @@
     "desc": "CAÑO PVC 060 \"BOSTICO\"",
     "cat": "plomeria",
     "unit": "entero x 4 mts",
-    "price": 13630.82,
+    "price": 14312.38,
     "frac": false,
     "sinstock": false
   },
@@ -4252,7 +4252,7 @@
     "desc": "CAÑO PVC 063 \"BOSTICO\"",
     "cat": "plomeria",
     "unit": "entero x 4 mts",
-    "price": 19048.62,
+    "price": 19838.06,
     "frac": false,
     "sinstock": false
   },
@@ -4261,7 +4261,7 @@
     "desc": "CAÑO PVC 100 BOSTICO",
     "cat": "plomeria",
     "unit": "entero x 4 mts",
-    "price": 21052.9,
+    "price": 22105.57,
     "frac": false,
     "sinstock": false
   },
@@ -4270,7 +4270,7 @@
     "desc": "CAÑO PVC 110 STD \"BOSTICO\"",
     "cat": "plomeria",
     "unit": "entero x 4mts",
-    "price": 26854.5,
+    "price": 28197.24,
     "frac": false,
     "sinstock": false
   },
@@ -4279,7 +4279,7 @@
     "desc": "CAÑO PVC 160 PLUS J/PEGAR (CLOACA) X 4MTS \"BOSTICO\"",
     "cat": "plomeria",
     "unit": "unidad",
-    "price": 62365.71,
+    "price": 65483.99,
     "frac": false,
     "sinstock": false
   },
@@ -4288,7 +4288,7 @@
     "desc": "CAÑO PVC N1 040 STANDART X 4MTS \"AMANCO\"",
     "cat": "plomeria",
     "unit": "unidad",
-    "price": 14409.3,
+    "price": 15273.86,
     "frac": false,
     "sinstock": false
   },
@@ -4297,7 +4297,7 @@
     "desc": "CAÑO PVC N1 063 STANDART X 4MTS \"AMANCO\"",
     "cat": "plomeria",
     "unit": "unidad",
-    "price": 23770.5,
+    "price": 25196.74,
     "frac": false,
     "sinstock": false
   },
@@ -4306,7 +4306,7 @@
     "desc": "CAÑO PVC N1 110 X 4MTS STANDART \"AMANCO\"",
     "cat": "plomeria",
     "unit": "unidad",
-    "price": 38701.17,
+    "price": 41023.23,
     "frac": false,
     "sinstock": false
   },
@@ -4324,7 +4324,7 @@
     "desc": "DEPOSITO PVC MOCHILA  APOYO 11 LT. MONKOTO",
     "cat": "plomeria",
     "unit": "unidad",
-    "price": 43774.63,
+    "price": 47611.78,
     "frac": false,
     "sinstock": false
   },
@@ -4477,7 +4477,7 @@
     "desc": "RAMAL AW 45° MH 110",
     "cat": "plomeria",
     "unit": "unidad",
-    "price": 10466.7,
+    "price": 10953.4,
     "frac": false,
     "sinstock": false
   },
