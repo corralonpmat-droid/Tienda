@@ -67,7 +67,7 @@
     "desc": "CAMIONADA DE ARENA COMUN MEDIANA",
     "cat": "aridos",
     "unit": "unidad",
-    "price": 176000.0,
+    "price": 192500.0,
     "frac": false,
     "sinstock": false
   },
@@ -103,7 +103,7 @@
     "desc": "MT. DE ARENA ENTREVERADA M.",
     "cat": "aridos",
     "unit": "metro",
-    "price": 48400.0,
+    "price": 50600.0,
     "frac": false,
     "sinstock": false
   },
@@ -184,7 +184,7 @@
     "desc": "BOLSA DE PLASTICOR x 25 KGS.",
     "cat": "cemento",
     "unit": "unidad",
-    "price": 8247.46,
+    "price": 8504.43,
     "frac": false,
     "sinstock": false
   },
@@ -274,7 +274,7 @@
     "desc": "CERAMICO PISO MAPUCHE ALL 1° 36X36 x m2",
     "cat": "ceramicos",
     "unit": "unidad",
-    "price": 10266.97,
+    "price": 10601.76,
     "frac": false,
     "sinstock": false
   },
@@ -679,7 +679,7 @@
     "desc": "CERESITA X 10 KG",
     "cat": "ferreteria",
     "unit": "unidad",
-    "price": 30500.0,
+    "price": 32604.14,
     "frac": false,
     "sinstock": false
   },
@@ -3847,7 +3847,7 @@
     "desc": "LADRILLON SCAC PARA LOSA 12.5X40X25",
     "cat": "ladrillos",
     "unit": "unidad",
-    "price": 2530.0,
+    "price": 2585.0,
     "frac": false,
     "sinstock": false
   },
@@ -3856,7 +3856,7 @@
     "desc": "LADRILLONES  8 X 18 X 30",
     "cat": "ladrillos",
     "unit": "unidad",
-    "price": 704.0,
+    "price": 720.5,
     "frac": false,
     "sinstock": false
   },
@@ -3865,7 +3865,7 @@
     "desc": "LADRILLONES 12 X 18 X 30",
     "cat": "ladrillos",
     "unit": "unidad",
-    "price": 913.0,
+    "price": 935.0,
     "frac": false,
     "sinstock": false
   },
@@ -3874,7 +3874,7 @@
     "desc": "LADRILLONES 18 X 18 X 30",
     "cat": "ladrillos",
     "unit": "unidad",
-    "price": 1243.0,
+    "price": 1270.5,
     "frac": false,
     "sinstock": false
   },
