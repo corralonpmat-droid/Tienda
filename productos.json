@@ -1156,7 +1156,7 @@
     "desc": "PINCEL TODO USO CERDA BLANCA  1/2\"    ESSAMET",
     "cat": "ferreteria",
     "unit": "unidad",
-    "price": 919.2,
+    "price": 1000.0,
     "frac": false,
     "sinstock": false
   },
@@ -1372,7 +1372,7 @@
     "desc": "TORNILLO FIX 22 X 44",
     "cat": "ferreteria",
     "unit": "unidad",
-    "price": 99.76,
+    "price": 103.75,
     "frac": true,
     "sinstock": false
   },
@@ -1579,7 +1579,7 @@
     "desc": "MEMBRANA AUTOADHESIVA 25 CM X 10 MTS.",
     "cat": "impermeabilizantes",
     "unit": "unidad",
-    "price": 44746.87,
+    "price": 42162.81,
     "frac": false,
     "sinstock": false
   },
