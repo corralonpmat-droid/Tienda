@@ -40,7 +40,7 @@
     "desc": "ALAMBRE NEGRO 8",
     "cat": "alambres",
     "unit": "unidad",
-    "price": 4340.0,
+    "price": 5213.7,
     "frac": false,
     "sinstock": false
   },
@@ -787,7 +787,7 @@
     "desc": "CERRADURA PRIVE Nº200",
     "cat": "ferreteria",
     "unit": "unidad",
-    "price": 23702.04,
+    "price": 24887.14,
     "frac": false,
     "sinstock": false
   },
@@ -823,7 +823,7 @@
     "desc": "CLAVO 1 1/2\" X KG.",
     "cat": "ferreteria",
     "unit": "unidad",
-    "price": 5366.21,
+    "price": 5668.78,
     "frac": false,
     "sinstock": false
   },
@@ -841,7 +841,7 @@
     "desc": "CLAVO 2 1/2\"",
     "cat": "ferreteria",
     "unit": "unidad",
-    "price": 5628.81,
+    "price": 5365.64,
     "frac": false,
     "sinstock": false
   },
@@ -1003,7 +1003,7 @@
     "desc": "ELECTRODO 2.5 MM X KG. CONARCO",
     "cat": "ferreteria",
     "unit": "unidad",
-    "price": 14923.41,
+    "price": 15859.21,
     "frac": false,
     "sinstock": false
   },
@@ -1498,7 +1498,7 @@
     "desc": "MALLA Q-084 (2,00X6mts) H4",
     "cat": "hierros",
     "unit": "unidad",
-    "price": 35670.0,
+    "price": 34285.57,
     "frac": false,
     "sinstock": false
   },
@@ -3948,6 +3948,15 @@
     "unit": "unidad",
     "price": 4801.44,
     "frac": true,
+    "sinstock": false
+  },
+  {
+    "cod": "6799",
+    "desc": "ENDUIDO PLASTICO X  1 LT. POLISOLVO",
+    "cat": "pinturas",
+    "unit": "unidad",
+    "price": 4579.48,
+    "frac": false,
     "sinstock": false
   },
   {
