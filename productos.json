@@ -913,7 +913,7 @@
     "desc": "DISCO DIAMANTADO MULTIUSO (TAJA/PIEDRA/METAL) 4.5\" NINERDARS",
     "cat": "ferreteria",
     "unit": "unidad",
-    "price": 9969.81,
+    "price": 10000.0,
     "frac": false,
     "sinstock": false
   },
@@ -4034,6 +4034,15 @@
   {
     "cod": "1194",
     "desc": "IMPREGNANTE BRILLANTE X 1 LT. ALGARROBO \"VENTO\"",
+    "cat": "pinturas",
+    "unit": "unidad",
+    "price": 13153.22,
+    "frac": true,
+    "sinstock": false
+  },
+  {
+    "cod": "1179L",
+    "desc": "IMPREGNANTE BRILLANTE X 1 LT. NATURAL \"VENTO\"",
     "cat": "pinturas",
     "unit": "unidad",
     "price": 13153.22,
