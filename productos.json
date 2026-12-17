@@ -3631,7 +3631,7 @@
     "desc": "SELLAROSCA HIDRO 3 X 25 CC",
     "cat": "instalacion-de-agua-a-rosca",
     "unit": "unidad",
-    "price": 2898.04,
+    "price": 3000.0,
     "frac": false,
     "sinstock": false
   },
@@ -4009,7 +4009,7 @@
     "desc": "FIJADOR SELLADOR X  1 LT. \"VENTO\"",
     "cat": "pinturas",
     "unit": "unidad",
-    "price": 4666.09,
+    "price": 4700.0,
     "frac": true,
     "sinstock": false
   },
