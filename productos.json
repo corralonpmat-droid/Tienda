@@ -49,7 +49,7 @@
     "desc": "BOLSA DE  ARENA FINA",
     "cat": "aridos",
     "unit": "unidad",
-    "price": 1000.0,
+    "price": 1100.0,
     "frac": false,
     "sinstock": false
   },
@@ -3838,7 +3838,7 @@
     "desc": "BOVEDILLA TELGOPOR 12cm X1 MT",
     "cat": "ladrillos",
     "unit": "unidad",
-    "price": 6090.0,
+    "price": 6650.0,
     "frac": false,
     "sinstock": false
   },
