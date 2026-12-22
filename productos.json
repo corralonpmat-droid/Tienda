@@ -211,7 +211,7 @@
     "desc": "FINO A LA CAL INTERIOR X 25 KG \"WEBER\"",
     "cat": "cemento",
     "unit": "unidad",
-    "price": 10919.77,
+    "price": 11220.15,
     "frac": false,
     "sinstock": false
   },
@@ -598,7 +598,7 @@
     "desc": "ADHESIVO FASTIX TRANSPARENTE  X 25 ML",
     "cat": "ferreteria",
     "unit": "unidad",
-    "price": 6381.48,
+    "price": 7000.0,
     "frac": false,
     "sinstock": false
   },
@@ -1012,7 +1012,7 @@
     "desc": "ESCALERA PINTOR 9 PELDAÑOS 3.05 MTS.",
     "cat": "ferreteria",
     "unit": "unidad",
-    "price": 100100.0,
+    "price": 99862.0,
     "frac": false,
     "sinstock": false
   },
@@ -1111,7 +1111,7 @@
     "desc": "MASCARA FOTOSENSIBLE PARA SOLDAR EMTOP",
     "cat": "ferreteria",
     "unit": "unidad",
-    "price": 53918.24,
+    "price": 59102.69,
     "frac": false,
     "sinstock": false
   },
@@ -1138,7 +1138,7 @@
     "desc": "MUROKAL X 1 LT.",
     "cat": "ferreteria",
     "unit": "unidad",
-    "price": 51666.24,
+    "price": 55825.0,
     "frac": false,
     "sinstock": false
   },
@@ -1291,7 +1291,7 @@
     "desc": "SIKA 1 HIDROFUGO X 1 LT.",
     "cat": "ferreteria",
     "unit": "unidad",
-    "price": 3500.0,
+    "price": 3843.0,
     "frac": false,
     "sinstock": false
   },
@@ -1300,7 +1300,7 @@
     "desc": "SIKA 1 HIDROFUGO X 5 LTS.",
     "cat": "ferreteria",
     "unit": "unidad",
-    "price": 9798.5,
+    "price": 10500.0,
     "frac": false,
     "sinstock": false
   },
@@ -3910,7 +3910,7 @@
     "desc": "CONVERTIDOR X 1 LT. NEGRO \"VENTO\"",
     "cat": "pinturas",
     "unit": "unidad",
-    "price": 14397.31,
+    "price": 14616.42,
     "frac": true,
     "sinstock": false
   },
@@ -4054,7 +4054,7 @@
     "desc": "IMPREGNANTE BRILLANTE X 1 LT. NOGAL \"VENTO\"",
     "cat": "pinturas",
     "unit": "unidad",
-    "price": 13153.22,
+    "price": 13265.71,
     "frac": true,
     "sinstock": false
   },
