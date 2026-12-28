@@ -247,7 +247,7 @@
     "desc": "BOLSA PEGAMENTO IMP. C/CERESITA WEBER",
     "cat": "ceramicos",
     "unit": "unidad",
-    "price": 14731.71,
+    "price": 16037.31,
     "frac": false,
     "sinstock": false
   },
@@ -1147,7 +1147,7 @@
     "desc": "PALA CUADRADA C/CORTO \"APACHE\"",
     "cat": "ferreteria",
     "unit": "unidad",
-    "price": 22796.51,
+    "price": 23000.0,
     "frac": false,
     "sinstock": false
   },
@@ -1498,7 +1498,7 @@
     "desc": "MALLA Q-084 (2,00X6mts) H4",
     "cat": "hierros",
     "unit": "unidad",
-    "price": 34285.57,
+    "price": 36731.02,
     "frac": false,
     "sinstock": false
   },
