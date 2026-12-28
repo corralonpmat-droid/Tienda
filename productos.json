@@ -22,7 +22,7 @@
     "desc": "ALAMBRE GALVANIZADO N° 20",
     "cat": "alambres",
     "unit": "100 g",
-    "price": 1229.72,
+    "price": 1240.9,
     "frac": true,
     "sinstock": false
   },
@@ -67,7 +67,7 @@
     "desc": "CAMIONADA DE ARENA COMUN MEDIANA",
     "cat": "aridos",
     "unit": "unidad",
-    "price": 192500.0,
+    "price": 203503.0,
     "frac": false,
     "sinstock": false
   },
@@ -103,7 +103,7 @@
     "desc": "MT. DE ARENA ENTREVERADA M.",
     "cat": "aridos",
     "unit": "metro",
-    "price": 50600.0,
+    "price": 52800.0,
     "frac": false,
     "sinstock": false
   },
@@ -193,7 +193,7 @@
     "desc": "CEMENTO BLANCO X KG. PREGO",
     "cat": "cemento",
     "unit": "unidad",
-    "price": 3428.16,
+    "price": 3457.76,
     "frac": true,
     "sinstock": false
   },
@@ -589,7 +589,7 @@
     "desc": "ACEITE P/MADERA LINO X LT. S10",
     "cat": "ferreteria",
     "unit": "unidad",
-    "price": 5379.39,
+    "price": 5249.71,
     "frac": true,
     "sinstock": false
   },
@@ -1336,7 +1336,7 @@
     "desc": "THINNER SELLO DE ORO X 900CC \"S10\"",
     "cat": "ferreteria",
     "unit": "unidad",
-    "price": 7323.46,
+    "price": 7384.31,
     "frac": true,
     "sinstock": false
   },
@@ -1345,7 +1345,7 @@
     "desc": "THINNER X 0,90 LT. ENVASADO \"S10\"",
     "cat": "ferreteria",
     "unit": "unidad",
-    "price": 6096.71,
+    "price": 6095.01,
     "frac": true,
     "sinstock": false
   },
@@ -1588,7 +1588,7 @@
     "desc": "MEMBRANA LIQUIDA BLANCA X  1LT VENTO",
     "cat": "impermeabilizantes",
     "unit": "unidad",
-    "price": 7079.58,
+    "price": 7138.96,
     "frac": true,
     "sinstock": false
   },
@@ -1597,7 +1597,7 @@
     "desc": "MEMBRANA LIQUIDA BLANCA X  4LTS VENTO",
     "cat": "impermeabilizantes",
     "unit": "unidad",
-    "price": 24918.72,
+    "price": 23714.26,
     "frac": false,
     "sinstock": false
   },
@@ -1606,7 +1606,7 @@
     "desc": "MEMBRANA LIQUIDA BLANCA X 10 LTS VENTO",
     "cat": "impermeabilizantes",
     "unit": "unidad",
-    "price": 53359.35,
+    "price": 56649.49,
     "frac": false,
     "sinstock": false
   },
@@ -1615,7 +1615,7 @@
     "desc": "MEMBRANA LIQUIDA BLANCA X 20 LTS VENTO",
     "cat": "impermeabilizantes",
     "unit": "unidad",
-    "price": 109341.4,
+    "price": 110286.07,
     "frac": false,
     "sinstock": false
   },
@@ -3883,7 +3883,7 @@
     "desc": "AGUARRAS X 900CC \"SOLAR\"",
     "cat": "pinturas",
     "unit": "unidad",
-    "price": 4000.0,
+    "price": 3946.7,
     "frac": true,
     "sinstock": false
   },
@@ -3892,7 +3892,7 @@
     "desc": "BARNIZ X 1 LT VENTO",
     "cat": "pinturas",
     "unit": "unidad",
-    "price": 12471.03,
+    "price": 12575.56,
     "frac": true,
     "sinstock": false
   },
@@ -3901,7 +3901,7 @@
     "desc": "BARNIZ X 1/2 LT VENTO",
     "cat": "pinturas",
     "unit": "unidad",
-    "price": 7530.42,
+    "price": 7591.0,
     "frac": true,
     "sinstock": false
   },
@@ -3928,7 +3928,7 @@
     "desc": "CONVERTIDOR X 1/2 LT. NEGRO  \"VENTO\"",
     "cat": "pinturas",
     "unit": "unidad",
-    "price": 8366.26,
+    "price": 8436.9,
     "frac": true,
     "sinstock": false
   },
@@ -3937,7 +3937,7 @@
     "desc": "CONVERTIDOR X 4 LTS. NEGRO \"VENTO\"",
     "cat": "pinturas",
     "unit": "unidad",
-    "price": 53501.96,
+    "price": 53967.16,
     "frac": false,
     "sinstock": false
   },
@@ -3946,7 +3946,7 @@
     "desc": "ENDUIDO PLASTICO X  1 LT. \"VENTO\"",
     "cat": "pinturas",
     "unit": "unidad",
-    "price": 4801.44,
+    "price": 4838.78,
     "frac": true,
     "sinstock": false
   },
@@ -3964,7 +3964,7 @@
     "desc": "ENDUIDO PLASTICO X  4 LTS. \"VENTO\"",
     "cat": "pinturas",
     "unit": "unidad",
-    "price": 14831.25,
+    "price": 14953.49,
     "frac": false,
     "sinstock": false
   },
@@ -3973,7 +3973,7 @@
     "desc": "ENDUIDO PLASTICO X 10 LTS. \"VENTO\"",
     "cat": "pinturas",
     "unit": "unidad",
-    "price": 32962.39,
+    "price": 33228.01,
     "frac": false,
     "sinstock": false
   },
@@ -3982,7 +3982,7 @@
     "desc": "ENDUIDO PLASTICO X 20 LTS. \"VENTO\"",
     "cat": "pinturas",
     "unit": "unidad",
-    "price": 62741.42,
+    "price": 63242.62,
     "frac": false,
     "sinstock": false
   },
@@ -3991,7 +3991,7 @@
     "desc": "ESMALTE SINTETICO X 1 LT. BLANCO VENTO\"",
     "cat": "pinturas",
     "unit": "unidad",
-    "price": 13381.72,
+    "price": 13497.33,
     "frac": true,
     "sinstock": false
   },
@@ -4000,7 +4000,7 @@
     "desc": "ESMALTE SINTETICO X 1/2 LT. BLANCO VENTO",
     "cat": "pinturas",
     "unit": "unidad",
-    "price": 7732.91,
+    "price": 7798.28,
     "frac": true,
     "sinstock": false
   },
@@ -4009,7 +4009,7 @@
     "desc": "FIJADOR SELLADOR X  1 LT. \"VENTO\"",
     "cat": "pinturas",
     "unit": "unidad",
-    "price": 4700.0,
+    "price": 4703.63,
     "frac": true,
     "sinstock": false
   },
@@ -4018,7 +4018,7 @@
     "desc": "FIJADOR SELLADOR X  4 LTS. \"VENTO\"",
     "cat": "pinturas",
     "unit": "unidad",
-    "price": 14851.18,
+    "price": 14974.37,
     "frac": false,
     "sinstock": false
   },
@@ -4027,7 +4027,7 @@
     "desc": "FIJADOR SELLADOR X 10 LTS. \"VENTO\"",
     "cat": "pinturas",
     "unit": "unidad",
-    "price": 32503.35,
+    "price": 32772.83,
     "frac": false,
     "sinstock": false
   },
@@ -4045,7 +4045,7 @@
     "desc": "IMPREGNANTE BRILLANTE X 1 LT. NATURAL \"VENTO\"",
     "cat": "pinturas",
     "unit": "unidad",
-    "price": 13153.22,
+    "price": 13265.71,
     "frac": true,
     "sinstock": false
   },
@@ -4063,7 +4063,7 @@
     "desc": "LATEX EXTERIOR X 10 LTS. \"VENTO\"",
     "cat": "pinturas",
     "unit": "unidad",
-    "price": 56498.91,
+    "price": 56986.78,
     "frac": false,
     "sinstock": false
   },
@@ -4072,7 +4072,7 @@
     "desc": "LATEX INTERIOR X  1 LT. \"SOLAR\"",
     "cat": "pinturas",
     "unit": "unidad",
-    "price": 4969.34,
+    "price": 5009.22,
     "frac": true,
     "sinstock": false
   },
@@ -4081,7 +4081,7 @@
     "desc": "LATEX INTERIOR X  4 LTS. \"SOLAR\"",
     "cat": "pinturas",
     "unit": "unidad",
-    "price": 15733.76,
+    "price": 15863.97,
     "frac": false,
     "sinstock": false
   },
@@ -4090,7 +4090,7 @@
     "desc": "LATEX INTERIOR X 10 LTS. \"SOLAR\"",
     "cat": "pinturas",
     "unit": "unidad",
-    "price": 34538.1,
+    "price": 34823.2,
     "frac": false,
     "sinstock": false
   },
@@ -4099,7 +4099,7 @@
     "desc": "PINTURA AL AGUA BLANCA \" VENTO \"",
     "cat": "pinturas",
     "unit": "unidad",
-    "price": 7841.56,
+    "price": 7904.07,
     "frac": true,
     "sinstock": false
   },
