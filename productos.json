@@ -31,7 +31,7 @@
     "desc": "ALAMBRE GALVANIZANDO 14 X KG",
     "cat": "alambres",
     "unit": "unidad",
-    "price": 5501.31,
+    "price": 5802.9,
     "frac": false,
     "sinstock": false
   },
@@ -823,7 +823,7 @@
     "desc": "CLAVO 1 1/2\" X KG.",
     "cat": "ferreteria",
     "unit": "unidad",
-    "price": 5668.78,
+    "price": 5756.81,
     "frac": false,
     "sinstock": false
   },
@@ -832,7 +832,7 @@
     "desc": "CLAVO 2 \" X KG.",
     "cat": "ferreteria",
     "unit": "unidad",
-    "price": 6197.89,
+    "price": 5448.97,
     "frac": false,
     "sinstock": false
   },
@@ -841,7 +841,7 @@
     "desc": "CLAVO 2 1/2\"",
     "cat": "ferreteria",
     "unit": "unidad",
-    "price": 5365.64,
+    "price": 5448.97,
     "frac": false,
     "sinstock": false
   },
@@ -994,7 +994,7 @@
     "desc": "ELECTRODO 2.0 MM X KG. CONARCO",
     "cat": "ferreteria",
     "unit": "unidad",
-    "price": 20300.0,
+    "price": 22165.28,
     "frac": false,
     "sinstock": false
   },
@@ -1003,7 +1003,7 @@
     "desc": "ELECTRODO 2.5 MM X KG. CONARCO",
     "cat": "ferreteria",
     "unit": "unidad",
-    "price": 15859.21,
+    "price": 16105.47,
     "frac": false,
     "sinstock": false
   },
@@ -1534,7 +1534,7 @@
     "desc": "TUBO RECTANGULAR 20X50X1.25  6 MTS(REGLA)",
     "cat": "hierros",
     "unit": "unidad",
-    "price": 38259.42,
+    "price": 33305.13,
     "frac": false,
     "sinstock": false
   },
@@ -1543,7 +1543,7 @@
     "desc": "TUBO RECTANGULAR 20X60X1.25  6 MTS(REGLA)",
     "cat": "hierros",
     "unit": "unidad",
-    "price": 43803.76,
+    "price": 40004.44,
     "frac": false,
     "sinstock": false
   },
@@ -3883,7 +3883,7 @@
     "desc": "AGUARRAS X 900CC \"SOLAR\"",
     "cat": "pinturas",
     "unit": "unidad",
-    "price": 3946.7,
+    "price": 4000.0,
     "frac": true,
     "sinstock": false
   },
