@@ -4140,6 +4140,15 @@
     "sinstock": false
   },
   {
+    "cod": "ROECO",
+    "desc": "RODILLOS LANA 22 CM  EKO",
+    "cat": "pinturas",
+    "unit": "unidad",
+    "price": 9396.59,
+    "frac": false,
+    "sinstock": false
+  },
+  {
     "cod": "AL050",
     "desc": "ADHESIVO PVC  60 c.c. LOSUNG",
     "cat": "plomeria",
